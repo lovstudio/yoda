@@ -440,4 +440,15 @@ export const catalogData: Record<string, CatalogEntryDef> = {
     docsUrl: 'https://support.devrev.ai/en-US/devrev/article/ART-21859-remote-mcp-server',
     credentialKeys: [],
   },
+  health_vietnam: {
+    config: {
+      type: 'http',
+      url: 'https://healthvietnam.com/mcp',
+    },
+    name: 'Health Vietnam',
+    description:
+      'Search bilingual clinical guides, WHO Asia-Pacific calculators, and healthcare directory',
+    docsUrl: 'https://github.com/healthvietnam/healthvietnam.com',
+    credentialKeys: [],
+  },
 };
